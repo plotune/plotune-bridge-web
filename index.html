@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F7F6F2" />
+    <meta name="color-scheme" content="light" />
+    <!-- GitHub Pages cannot set headers. connect-src must allow ws:/wss: to a device on a private network the page cannot know in advance.
+         The https hosts are the optional cloud sign-in (account API), Stream project/pairing calls, and Upload to Plotune (the
+         project files at files.plotune.net and the presigned PUTs to its R2 bucket); no other https origin is allowed for connections. img-src allows https images for a Map panel's optional background tiles (OpenStreetMap or a Custom
+         XYZ server the user names); a Map makes no tile request until the user enables tiles for that panel. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: https:; media-src 'self' blob:; font-src 'self'; connect-src 'self' ws: wss: https://api.plotune.net https://stream.plotune.net https://nexus.plotune.net wss://nexus.plotune.net https://files.plotune.net https://*.r2.cloudflarestorage.com; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <link rel="icon" href="./favicon.ico" />
+    <title>Plotune Bridge</title>
+    <script type="module" crossorigin src="./assets/main-B7ZrLkeS.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BrVfq_k5.js">
+    <link rel="modulepreload" crossorigin href="./assets/sso-KoitizES.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-DYumYosP.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
