@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "generated": "2026-12-15T07:50:37Z",
+  "extensions": [
+    {
+      "id": "plotune-fft",
+      "name": "FFT analyzer",
+      "publisher": "plotune",
+      "version": "2.0.7",
+      "summary": "Live spectrum of any signal, with a panel for window, band and limits.",
+      "features": [
+        "signals",
+        "sinks",
+        "panels"
+      ],
+      "contract": 2,
+      "repo": "plotune/plotune-sdk",
+      "run": "local",
+      "assets": {
+        "logo": "plotune-fft/logo.svg",
+        "cover": "plotune-fft/cover.webp",
+        "shots": [
+          "plotune-fft/shot-1.webp",
+          "plotune-fft/shot-2.webp"
+        ]
+      },
+      "packages": {
+        "linux-x64": {
+          "url": "https://github.com/plotune/plotune-sdk/releases/download/extensions-2.0.7/plotune-fft-linux-x64.zip",
+          "size": 1360486,
+          "sha256": "df03a18e12706e2d52c804cef918ee2371eed4237f76d9fdcb1064f7680cc1a0"
+        },
+        "windows-x64": {
+          "url": "https://github.com/plotune/plotune-sdk/releases/download/extensions-2.0.7/plotune-fft-windows-x64.zip",
+          "size": 1884683,
+          "sha256": "7bfdc5d9a1775578757bda0b5fc8546a9342185d74b94b1914bbbdf4dce3063f"
+        }
+      }
+    },
+    {
+      "id": "plotune-webhook",
+      "name": "Webhook receiver",
+      "publisher": "plotune",
+      "version": "2.0.7",
+      "summary": "Turns JSON posted to a local endpoint into live signals.",
+      "features": [
+        "signals",
+        "settings",
+        "panels"
+      ],
+      "contract": 2,
+      "repo": "plotune/plotune-sdk",
+      "run": "local",
+      "assets": {
+        "logo": "plotune-webhook/logo.svg",
+        "cover": "plotune-webhook/cover.webp",
+        "shots": [
+          "plotune-webhook/shot-1.webp",
+          "plotune-webhook/shot-2.webp"
+        ]
+      },
+      "packages": {
+        "any": {
+          "url": "https://github.com/plotune/plotune-sdk/releases/download/extensions-2.0.7/plotune-webhook-any.zip",
+          "size": 106597,
+          "sha256": "9841f11e1c87524808d81828d909cc0996f181cbef80c1d51e2f14f4be43a539"
+        }
+      }
+    },
+    {
+      "id": "plotune-motor-sim",
+      "name": "Motor simulator",
+      "publisher": "plotune",
+      "version": "2.0.7",
+      "summary": "A simulated motor with a panel for speed, mode and a temperature limit.",
+      "features": [
+        "signals",
+        "sinks",
+        "panels"
+      ],
+      "contract": 2,
+      "repo": "plotune/plotune-sdk",
+      "run": "local",
+      "assets": {
+        "logo": "plotune-motor-sim/logo.svg",
+        "cover": "plotune-motor-sim/cover.webp",
+        "shots": [
+          "plotune-motor-sim/shot-1.webp",
+          "plotune-motor-sim/shot-2.webp"
+        ]
+      },
+      "packages": {
+        "linux-x64": {
+          "url": "https://github.com/plotune/plotune-sdk/releases/download/extensions-2.0.7/plotune-motor-sim-linux-x64.zip",
+          "size": 348083,
+          "sha256": "53b61668183ce498ba4204f06c36d46e7bb78e586b97e1f1b67c9fc067a156d4"
+        },
+        "windows-x64": {
+          "url": "https://github.com/plotune/plotune-sdk/releases/download/extensions-2.0.7/plotune-motor-sim-windows-x64.zip",
+          "size": 348082,
+          "sha256": "e176efe69bede2f7f27b3e574c3a9ce4e0d668f48d52f974f124c3714916bf8c"
+        }
+      }
+    }
+  ]
+}
