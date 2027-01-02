@@ -1,0 +1,33 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: ECU VCU ABS TCU
+
+BO_ 200 EngineStatus: 8 ECU
+ SG_ EngineSpeed : 0|16@1+ (0.25,0) [0|16383.75] "rpm" VCU
+ SG_ CoolantTemp : 16|8@1+ (1,-40) [-40|215] "degC" VCU
+ SG_ ThrottlePosition : 24|8@1+ (0.4,0) [0|100] "%" VCU
+ SG_ AliveCounter : 32|4@1+ (1,0) [0|15] "" VCU
+
+BO_ 500 VehicleDynamics: 8 ABS
+ SG_ VehicleSpeed : 0|16@1+ (0.01,0) [0|655.35] "km/h" VCU
+ SG_ SteeringAngle : 16|16@1- (0.1,0) [-3276.8|3276.7] "deg" VCU
+ SG_ LongitudinalAccel : 32|16@1- (0.001,0) [-32.768|32.767] "m/s2" VCU
+
+BO_ 700 BrakeStatus: 8 ABS
+ SG_ BrakePedal : 0|1@1+ (1,0) [0|1] "" VCU
+ SG_ BrakePressure : 8|12@1+ (0.1,0) [0|409.5] "bar" VCU
+
+BO_ 1000 Transmission: 8 TCU
+ SG_ GearSelector : 0|4@1+ (1,0) [0|15] "" VCU
+ SG_ CurrentGear : 4|4@1+ (1,0) [0|8] "" VCU
+
+CM_ "Synthetic demo vehicle for the Plotune Research CAN decoding guide. Generated, not recorded from a real vehicle. CC0 1.0.";
+CM_ SG_ 200 EngineSpeed "Crankshaft speed.";
+CM_ SG_ 500 VehicleSpeed "Vehicle speed over ground.";
+CM_ SG_ 700 BrakePedal "Brake pedal switch.";
+VAL_ 700 BrakePedal 0 "Released" 1 "Pressed" ;
+VAL_ 1000 GearSelector 0 "P" 1 "R" 2 "N" 3 "D" ;

@@ -1,0 +1,1 @@
+(function(){let e=/* @__PURE__ */ new Map;self.onmessage=t=>{let{id:n,ms:r,cancel:i}=t.data;i===void 0?n!==void 0&&e.set(n,setTimeout(()=>{e.delete(n),self.postMessage(n)},r??0)):(clearTimeout(e.get(i)),e.delete(i))}})();

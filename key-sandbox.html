@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- The key-function sandbox (packages/workspace-ui/src/keyfn/sandbox.ts). The page loads it in an <iframe sandbox="allow-scripts">
+         without allow-same-origin, so it has an opaque origin. Its own policy: its one script, evaluation for the user's function in
+         a blob worker, and no network at all. Nothing else loads here. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'unsafe-eval'; worker-src blob:; connect-src 'none'; img-src 'none'; style-src 'none'; font-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Key function sandbox</title>
+    <script src="key-sandbox.js"></script>
+  </head>
+  <body></body>
+</html>
